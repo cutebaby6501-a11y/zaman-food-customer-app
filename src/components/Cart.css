@@ -1,0 +1,136 @@
+.cart-sidebar {
+  background: white;
+  width: 350px;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.cart-sidebar h2 {
+  color: #333;
+  margin-top: 0;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 10px;
+}
+
+.empty-cart {
+  text-align: center;
+  color: #999;
+  padding: 30px 0;
+}
+
+.cart-items {
+  max-height: 300px;
+  overflow-y: auto;
+  margin-bottom: 20px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background: #f9f9f9;
+  border-radius: 5px;
+  margin-bottom: 8px;
+}
+
+.cart-item p {
+  margin: 3px 0;
+  color: #333;
+}
+
+.item-price {
+  color: #667eea;
+  font-weight: bold;
+}
+
+.remove-btn {
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+.remove-btn:hover {
+  background: #ff5252;
+}
+
+.cart-total {
+  background: #f0f0f0;
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.cart-total h3 {
+  margin: 0;
+  color: #667eea;
+}
+
+.delivery-section {
+  border-top: 2px solid #e0e0e0;
+  padding-top: 15px;
+}
+
+.delivery-section input {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #e0e0e0;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  font-size: 0.9em;
+}
+
+.location-btn {
+  width: 100%;
+  padding: 10px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-bottom: 10px;
+  transition: background 0.3s;
+}
+
+.location-btn:hover {
+  background: #764ba2;
+}
+
+.location-info {
+  font-size: 0.8em;
+  color: #666;
+  margin: 10px 0;
+}
+
+.checkout-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1em;
+  transition: transform 0.3s;
+}
+
+.checkout-btn:hover:not(:disabled) {
+  transform: scale(1.02);
+}
+
+.checkout-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
